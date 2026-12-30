@@ -192,7 +192,29 @@
     { const el = document.querySelector('[data-event-id="10"]'); const handler = function(event) { closeLightbox(event); }; el.addEventListener("click", handler); }
     { const el = document.querySelector('[data-event-id="11"]'); const handler = function(event) { closeLightbox(event, true); }; el.addEventListener("click", handler); }
   
-document.querySelectorAll('[data-committee-dialog]').forEach(button=>{const dialog=document.getElementById(button.dataset.committeeDialog);button.addEventListener('click',()=>{if(!dialog.open){dialog.showModal();dialog.scrollTop=0;}});dialog.addEventListener('close',()=>button.focus({preventScroll:true}));dialog.addEventListener('click',event=>{if(event.target===dialog){const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close();}});});
+// Open on the standard click event, including keyboard activation.
+// On touch devices, avoid backdrop click retargeting closing a newly opened dialog.
+document.querySelectorAll('[data-committee-dialog]').forEach(button => {
+  const dialog = document.getElementById(button.dataset.committeeDialog);
+  if (!dialog) return;
+  button.addEventListener('click', event => {
+    event.preventDefault();
+    event.stopPropagation();
+    if (!dialog.open) { dialog.showModal(); dialog.scrollTop = 0; }
+  });
+  dialog.addEventListener('close', () => button.focus({preventScroll:true}));
+  let backdropDown = false;
+  function outside(event) {
+    const r = dialog.getBoundingClientRect();
+    return event.target === dialog && (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom);
+  }
+  dialog.addEventListener('pointerdown', event => { backdropDown = outside(event); });
+  dialog.addEventListener('pointercancel', () => { backdropDown = false; });
+  dialog.addEventListener('click', event => {
+    if (backdropDown && outside(event)) dialog.close();
+    backdropDown = false;
+  });
+});
 document.querySelectorAll('dialog .modal-close-btn').forEach(button=>button.addEventListener('click',()=>button.closest('dialog').close()));
 document.querySelectorAll('[data-award]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-award]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelectorAll('[data-award-panel]').forEach(x=>x.hidden=x.dataset.awardPanel!==b.dataset.award);}));
 const langButton=document.getElementById('languageToggle');

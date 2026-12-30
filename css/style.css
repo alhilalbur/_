@@ -1,3 +1,4 @@
+@font-face { font-family: Cairo; src: url('../fonts/Cairo-Variable.woff2') format('woff2'); font-style: normal; font-weight: 200 1000; font-display: swap; }
 
     :root {
       --bg-white: #ffffff;
@@ -22,7 +23,7 @@
     }
 
     body {
-      font-family: "Alexandria", sans-serif;
+      font-family: Cairo, Arial, sans-serif;
       background-color: var(--bg-white);
       color: var(--text-dark);
       line-height: 1.75;
@@ -153,7 +154,7 @@
     nav button.nav-link-btn {
       background: none;
       border: none;
-      font-family: "Alexandria", sans-serif;
+      font-family: Cairo, Arial, sans-serif;
       text-decoration: none;
       color: var(--text-dark);
       font-weight: 700;
@@ -374,7 +375,7 @@
       gap: 0.85rem;
       padding: 0.82rem 1.05rem;
       border-radius: 22px;
-      font-family: "Alexandria", sans-serif;
+      font-family: Cairo, Arial, sans-serif;
       text-decoration: none;
       cursor: pointer;
       transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s ease;
@@ -1184,9 +1185,13 @@ html[dir=ltr] .brand-text { text-align: center; }
 @media(max-width: 768px) { .brand { gap: .45rem; } .brand-text strong { font-size: 1.05rem; } .brand-text span { font-size: .65rem; } html[lang=en] .brand-text span { font-size: .58rem; } }
 
 /* V2.3: identity and single-tap controls */
-.brand-text, .hero h1.team-heading { font-family: Alexandria, Cairo, Arial, sans-serif; }
+.brand-text, .hero h1.team-heading { font-family: Cairo, Arial, sans-serif; }
 .hero h1 .team-heading-main { font-size: clamp(2.2rem, 5.5vw, 3.5rem); font-weight: 800; line-height: 1.4; }
 .hero h1 .team-heading-sub { font-weight: 500; line-height: 1.65; }
 html[lang=en] .hero h1 .team-heading-main { letter-spacing: .035em; }
 .committee-about-btn { touch-action: manipulation; }
 @media (hover: none), (pointer: coarse) { .committee-slider-card { transition: none; } }
+
+/* V2.4: consistent typography and direct tap controls */
+button[data-committee-dialog] { touch-action: manipulation; }
+@media (hover: none), (pointer: coarse) { button[data-committee-dialog] { transition: none; } }
