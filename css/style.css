@@ -22,7 +22,7 @@
     }
 
     body {
-      font-family: 'Alexandria', sans-serif;
+      font-family: "Alexandria", sans-serif;
       background-color: var(--bg-white);
       color: var(--text-dark);
       line-height: 1.75;
@@ -117,9 +117,9 @@
       transition: transform 0.25s ease;
     }
 
-    .brand:hover .brand-logo-wrap {
+    @media (hover: hover) and (pointer: fine) {.brand:hover .brand-logo-wrap {
       transform: scale(1.04);
-    }
+    }}
 
     .brand-logo-wrap img {
       width: 100%;
@@ -153,7 +153,7 @@
     nav button.nav-link-btn {
       background: none;
       border: none;
-      font-family: 'Alexandria', sans-serif;
+      font-family: "Alexandria", sans-serif;
       text-decoration: none;
       color: var(--text-dark);
       font-weight: 700;
@@ -164,11 +164,11 @@
       transition: all 0.2s ease;
     }
 
-    nav a:hover,
+    @media (hover: hover) and (pointer: fine) {nav a:hover,
     nav button.nav-link-btn:hover {
       color: var(--blue-glass-accent);
       background: rgba(34, 118, 204, 0.09);
-    }
+    }}
 
     .menu-toggle {
       display: none;
@@ -275,13 +275,13 @@
       transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
     }
 
-    .unified-link-btn:hover {
+    @media (hover: hover) and (pointer: fine) {.unified-link-btn:hover {
       transform: translateY(-2px);
       filter: brightness(1.06);
       box-shadow:
         0 12px 26px rgba(34, 118, 204, 0.38),
         inset 0 1.5px 1px rgba(255, 255, 255, 0.65);
-    }
+    }}
 
     .dock-divider {
       width: 1px;
@@ -336,7 +336,7 @@
       z-index: 1;
     }
 
-    .ios-glass-icon:hover {
+    @media (hover: hover) and (pointer: fine) {.ios-glass-icon:hover {
       transform: translateY(-4px) scale(1.07);
       background: linear-gradient(145deg, rgba(52, 145, 238, 0.88), rgba(24, 102, 184, 0.92));
       color: #ffffff;
@@ -344,11 +344,11 @@
       box-shadow:
         0 14px 26px rgba(34, 118, 204, 0.28),
         inset 0 1.5px 1px rgba(255, 255, 255, 0.65);
-    }
+    }}
 
-    .ios-glass-icon:hover::before {
+    @media (hover: hover) and (pointer: fine) {.ios-glass-icon:hover::before {
       background: linear-gradient(180deg, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0));
-    }
+    }}
 
     .initiatives-grid {
       width: 100%;
@@ -374,7 +374,7 @@
       gap: 0.85rem;
       padding: 0.82rem 1.05rem;
       border-radius: 22px;
-      font-family: 'Alexandria', sans-serif;
+      font-family: "Alexandria", sans-serif;
       text-decoration: none;
       cursor: pointer;
       transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s ease;
@@ -404,12 +404,12 @@
         inset 0 -1.5px 3px rgba(34, 118, 204, 0.10);
     }
 
-    .initiative-btn:hover {
+    @media (hover: hover) and (pointer: fine) {.initiative-btn:hover {
       transform: translateY(-4px);
       box-shadow:
         0 18px 36px rgba(34, 118, 204, 0.22),
         inset 0 1.5px 1px rgba(255, 255, 255, 1);
-    }
+    }}
 
     .initiative-btn-right {
       display: flex;
@@ -565,9 +565,9 @@
       transition: background 0.2s ease;
     }
 
-    .modal-close-btn:hover {
+    @media (hover: hover) and (pointer: fine) {.modal-close-btn:hover {
       background: #e6f2fc;
-    }
+    }}
 
     .academy-block {
       background: rgba(255, 255, 255, 0.78);
@@ -728,12 +728,12 @@
       transition: transform 0.24s ease, box-shadow 0.24s ease;
     }
 
-    .glass-card:hover {
+    @media (hover: hover) and (pointer: fine) {.glass-card:hover {
       transform: translateY(-4px);
       box-shadow:
         0 18px 36px rgba(34, 118, 204, 0.14),
         inset 0 1.5px 1px rgba(255, 255, 255, 1);
-    }
+    }}
 
     .card-glass-badge {
       width: 52px;
@@ -785,10 +785,10 @@
       transition: transform 0.25s ease, box-shadow 0.25s ease;
     }
 
-    .committee-slider-card:hover {
+    @media (hover: hover) and (pointer: fine) {.committee-slider-card:hover {
       transform: translateY(-4px);
       box-shadow: 0 20px 42px rgba(34, 118, 204, 0.17);
-    }
+    }}
 
     .slider-viewport {
       position: relative;
@@ -870,10 +870,10 @@
       transition: background 0.2s ease, transform 0.2s ease;
     }
 
-    .slider-arrow:hover {
+    @media (hover: hover) and (pointer: fine) {.slider-arrow:hover {
       background: #ffffff;
       transform: translateY(-50%) scale(1.08);
-    }
+    }}
 
     .slider-arrow.prev {
       right: 12px;
@@ -1135,7 +1135,7 @@
 .slider-viewport { aspect-ratio: 16 / 9; }
 [data-prefix="media"] .slide-item img { object-fit: contain; background: #edf2fa; }
 
-.committee-about-btn{display:inline-flex;align-items:center;justify-content:center;margin-top:.65rem;padding:.4rem 1rem;min-height:44px;border:1px solid rgba(34,118,204,.24);border-radius:12px;background:rgba(255,255,255,.75);color:var(--blue-deep,#174d86);font:inherit;font-weight:700;cursor:pointer}.committee-about-btn:hover{background:#e0efff}.committee-about-btn:focus-visible{outline:2px solid #2276cc;outline-offset:3px}.committee-about-dialog p{line-height:1.9;margin:0}.committee-about-dialog{width:min(560px,calc(100% - 24px));box-sizing:border-box}
+.committee-about-btn{display:inline-flex;align-items:center;justify-content:center;margin-top:.65rem;padding:.4rem 1rem;min-height:44px;border:1px solid rgba(34,118,204,.24);border-radius:12px;background:rgba(255,255,255,.75);color:var(--blue-deep,#174d86);font:inherit;font-weight:700;cursor:pointer}@media (hover: hover) and (pointer: fine) {.committee-about-btn:hover{background:#e0efff}}.committee-about-btn:focus-visible{outline:2px solid #2276cc;outline-offset:3px}.committee-about-dialog p{line-height:1.9;margin:0}.committee-about-dialog{width:min(560px,calc(100% - 24px));box-sizing:border-box}
 .story-trigger-wrap{text-align:center;margin:18px 0 0}.story-trigger-wrap button{padding:12px 24px;font:inherit;font-weight:800;color:#175795;border:1px solid #b8d3eb;border-radius:16px;background:linear-gradient(135deg,#fff,#e0effc);cursor:pointer;box-shadow:0 5px 18px #17579515}.team-story{width:min(880px,94vw)!important;max-height:88vh;overflow:auto;overscroll-behavior:contain}.team-story .academy-header{position:sticky;top:0;z-index:2;background:#f4f9ff}.story-content{padding:12px}.story-brand{text-align:center;padding:10px}.story-brand img{width:120px;height:120px;object-fit:contain;border-radius:16px;background:white}.story-brand h2{font-size:1.2rem;color:#175795}.story-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}.story-stats div{text-align:center;padding:10px 4px;background:#e6f0fc;border-radius:12px;font-size:.85rem}.story-stats strong{display:block;font-size:1.5rem;color:#175795}.story-awards{display:grid;grid-template-columns:1fr 1fr;gap:12px}.story-awards>div{padding:12px;border-radius:14px}.story-gold{background:#fff7e4;border:1px solid #e7ca81}.story-silver{background:#f0f3f7;border:1px solid #c5cedb}.story-content ul{list-style:none;padding:0;margin:8px 0}.story-content li{padding:8px 0;border-bottom:1px solid #879bb52b;display:flex;gap:10px;align-items:baseline}.story-content li strong{flex-shrink:0;color:#175795}.story-content p{line-height:1.9}.story-content h4{margin:0 0 8px}@media(max-width:600px){.story-awards{grid-template-columns:1fr}.story-stats{grid-template-columns:repeat(2,1fr)}.story-content{padding:4px}.team-story .academy-header h2{font-size:1rem}}
 
 body{font-family:Cairo,Arial,sans-serif;line-height:1.85;background:#fff;color:#19324a} .ambient-bg{background:radial-gradient(ellipse at 85% 0%,#edf5ff,transparent 48%),white}.hero{padding:3.5rem 1rem 2.5rem}.hero h1{font-size:clamp(1.65rem,4vw,2.6rem);font-weight:800;margin-bottom:1.4rem}.ios-glass-dock{box-shadow:none;background:#f6f9fd;border:1px solid #e0eaf4}.content-section{max-width:1080px!important;padding:2.4rem 1.2rem!important;margin:auto!important}.section-header{margin-bottom:1.25rem}.section-header h2{font-size:1.65rem;font-weight:700}.about-intro{max-width:700px;margin:auto;text-align:center;color:#46627d;font-size:1rem}.story-trigger-wrap{margin-top:1.2rem}.story-trigger-wrap button,.committee-about-btn{background:#edf4fc;color:#124e8c;border:1px solid #d9e7f6;box-shadow:none;font-weight:700;border-radius:12px}.committees-grid{gap:1.4rem}.committee-slider-card{background:white;border:1px solid #e1e9f2;box-shadow:0 5px 18px #124e8c09;border-radius:18px}.committee-info{background:white;padding:1rem 1.2rem}.committee-info h3{font-weight:700}.committee-info p{display:none}.committee-about-btn{margin-top:.6rem}.initiatives-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:none;gap:1rem;margin:auto}.library-item{grid-column:auto;max-width:none}.initiative-btn{height:100%;min-height:86px;background:#f7faff;border:1px solid #e1eaf4;box-shadow:none}.initiative-title{font-size:1rem}.slide-item{overflow:hidden}.slide-item img.slide-backdrop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover!important;filter:blur(22px);transform:scale(1.12);opacity:.7}.slide-item img.slide-foreground{position:relative;z-index:1;object-fit:contain!important;background:transparent!important}.library-dialog{background:#fff;border-radius:20px;padding:1.25rem;box-shadow:0 20px 70px #142d4930}.team-story{width:min(760px,calc(100% - 24px));max-width:760px;max-height:88dvh}.team-story .academy-header{position:sticky;top:-1.25rem;background:#fff;z-index:5;padding:.8rem 0;border-bottom:1px solid #e5edf5}.story-brand{padding:1rem 0 1.5rem}.story-brand img{width:85px;height:85px;object-fit:contain}.story-brand h2{font-size:1.25rem}.story-content .academy-block{background:none;border:0;border-radius:0;box-shadow:none;padding:1.15rem 0;margin:0;border-top:1px solid #e5edf5}.story-content h3{font-size:1.1rem;color:#124e8c;margin-bottom:.55rem}.story-content p{font-size:.96rem;line-height:1.9;font-weight:400}.award-tabs{display:flex;gap:.35rem;background:#f0f4f9;border-radius:12px;padding:.3rem;margin:1rem 0}.award-tabs button{flex:1;border:0;background:transparent;color:#46627d;font:inherit;font-size:.85rem;padding:.55rem .2rem;border-radius:9px;cursor:pointer}.award-tabs button[aria-pressed=true]{background:white;color:#124e8c;font-weight:700;box-shadow:0 1px 5px #124e8c15}.award-panel[hidden]{display:none!important}.award-panel ul{list-style:none;padding:0;margin:0}.award-panel li{display:flex;gap:1rem;align-items:baseline;padding:.7rem 0;border-bottom:1px solid #e5edf5;font-size:.94rem}.award-panel li strong{color:#124e8c;min-width:3rem}.award-panel[data-award-panel=gold] li strong{color:#957026}.award-panel[data-award-panel=silver] li strong{color:#657486}footer{background:#f7f9fc;box-shadow:none;padding:1.5rem}.section-header h2::after{display:none}@media(max-width:768px){.hero{padding:2rem .8rem 1.5rem}.content-section{padding:1.7rem 1rem!important}.initiatives-grid{grid-template-columns:1fr}.initiative-btn{min-height:70px}.committees-grid{gap:1rem}.team-story{padding:1rem}.team-story .academy-header{top:-1rem}.award-tabs button{font-size:.76rem}.award-panel li{gap:.6rem}}
@@ -1182,3 +1182,11 @@ html[dir=ltr] .brand-text { text-align: center; }
 .hero h1 .team-heading-main { font-size: clamp(2rem, 5.5vw, 3.5rem); font-weight: 800; color: var(--blue-deep); }
 .hero h1 .team-heading-sub { font-size: clamp(1rem, 2.7vw, 1.65rem); font-weight: 500; color: var(--blue-glass-accent); }
 @media(max-width: 768px) { .brand { gap: .45rem; } .brand-text strong { font-size: 1.05rem; } .brand-text span { font-size: .65rem; } html[lang=en] .brand-text span { font-size: .58rem; } }
+
+/* V2.3: identity and single-tap controls */
+.brand-text, .hero h1.team-heading { font-family: Alexandria, Cairo, Arial, sans-serif; }
+.hero h1 .team-heading-main { font-size: clamp(2.2rem, 5.5vw, 3.5rem); font-weight: 800; line-height: 1.4; }
+.hero h1 .team-heading-sub { font-weight: 500; line-height: 1.65; }
+html[lang=en] .hero h1 .team-heading-main { letter-spacing: .035em; }
+.committee-about-btn { touch-action: manipulation; }
+@media (hover: none), (pointer: coarse) { .committee-slider-card { transition: none; } }
